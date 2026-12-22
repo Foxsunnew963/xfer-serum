@@ -62,3 +62,4 @@ Learn the modulation matrix before anything else. Set up one LFO and one envelop
 Xfer Serum is developed and sold by Xfer Records. This page is an independent write up and is not affiliated with or endorsed by Xfer Records. Product names and trademarks belong to their respective owners.
 
 <!-- m:ec3bee297f -->
+
